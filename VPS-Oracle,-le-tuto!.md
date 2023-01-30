@@ -8,3 +8,8 @@ Vous devez vous créer un compte en vous rendant à l’adresse https://cloud.or
 On vous demandera tout plein d’information, vous devez entrer des informations valide car leur système de détection de compte multiples et invalide est assez facile à frustrer!
 
 Ensuite viendra le temps de choisir votre région, je suis du Québec, j’ai donc choisi Montréal.
+
+## Création de votre instance
+Dès que votre compte est approuvé et créé vous aurez l’opportunité de créer votre première instance. 
+Une fois dans Oracle Cloud :
+
