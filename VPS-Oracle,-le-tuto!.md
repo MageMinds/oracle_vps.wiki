@@ -13,4 +13,4 @@ Ensuite viendra le temps de choisir votre région, je suis du Québec, j’ai do
 Dès que votre compte est approuvé et créé vous aurez l’opportunité de créer votre première instance. 
 Une fois dans Oracle Cloud :
 * Cliquez sur le menu burger en haut à gauche et choisissez Instances
-
+![](https://i.imgur.com/PJMD0yJ.png)
