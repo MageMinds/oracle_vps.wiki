@@ -1,6 +1,10 @@
 # Introduction
 Ce document vous aidera à construire un VPS avec Oracle et leur offre gratuite. La particularité de ce VPS c’est qu’il vous offre des processeurs ARM au lieu des traditionnels x86.
+
 L’offre gratuite pour la vie d’Oracle inclus 4 cœurs ARM Ampere et 24 Go de mémoire vive. Il vous offre aussi 10 To de téléversement. Dans les terme d’engagement vous n’êtes pas supposé faire des choses illégales avec votre connexion, donc faire du torrent n’est pas conseillé. N’oubliez jamais que votre identité réelle est attachée à ce VPS.
+
 Vous devez vous créer un compte en vous rendant à l’adresse https://cloud.oracle.com/. Vous devez utiliser un navigateur vanille, C’est-à-dire un navigateur sans bloqueur de publicité ou tout autre plugin. J’utilise Edge pour se faire, car je n’y ai installé aucun outil de retrait de publicité ou fait de configuration quelconque pour bloquer des pop-ups. Bref Edge sans tambour ni trompette tel qu’il est configuré quand on l’ouvre pour la première fois.
+
 On vous demandera tout plein d’information, vous devez entrer des informations valide car leur système de détection de compte multiples et invalide est assez facile à frustrer!
+
 Ensuite viendra le temps de choisir votre région, je suis du Québec, j’ai donc choisi Montréal.
