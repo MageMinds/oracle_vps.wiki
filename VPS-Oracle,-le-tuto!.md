@@ -47,3 +47,44 @@ Nous allons se créer une adresse IPv4 réservée qui ne changera pas automatiqu
 
 * Cliquez sur ![Réserver une adresse IP publique](https://i.imgur.com/cjOPTmE.png) et remplissez les champs comme suit:
 ![](https://i.imgur.com/Ghzgmv4.png)
+
+## Création d'adresses IPv6
+Cette portion est optionnelle, mais conseillée si vous voulez que votre VPS fasse partie de la solution! 
+Nous allons maintenant créer un block d'adresses IPv6 pour votre VPS ce qui lui donnera accès à l'Internet IPv6!
+Vous remarquerez aussi que cette section du site n'est pas encore traduite...
+
+* Cliquez sur le menu burger et choisissez **Réseaux cloud virtuel**
+![Réseaux cloud virtuel](https://i.imgur.com/Wxw6pEu.png)
+
+* Ensuite cliquez sur le réseau que nous avons créé lors de la création de notre VPS.
+![](https://i.imgur.com/y7ydLd3.png)
+
+* Ensuite cliquez sur *CIDR Blocks/Prefixes** à gauche dans le menu d'options. Cliquez sur **Add CIDR block/IPv6 prefix**. Remplissez les champs comme sur l'image. Cliquez finalement sur le bouton **Add CIDR Blocks/Prefixes**.
+![](https://i.imgur.com/VuN6IQ8.png)
+
+* Il faut maintenant assigner un block à notre réseau virtuel, cliquez sur **Sous-réseaux** à gauche et ensuite sur le subnet que l'on a créé à la création de notre VPS.
+![](https://i.imgur.com/SCdSgqg.png)
+
+* Cliquez ensuite à gauche sur **IPv6 Prefixes** et cliquez sur le bouton ![Add IPv6 Prefix](https://i.imgur.com/BXnDuAN.png) et renseignez le préfixe que vous désirez pour votre réseau. Sans entrer dans tous les détails; Oracle vous assigne un /56 pour votre compte et vous devez créer un /64 pour votre subnet. J'ai choisi 00, mais vous avez le choix de 00 à FF.
+![](https://i.imgur.com/WLZtA50.png)
+
+* Nous devons créer une règle de pare feu pour laisser passer les paquets IPv6, pour se faire cliquez à gauche dans la section **Liste de sécurité** et ensuite délectionnez la seule entrée dans le tables nommé **Default Security List for ...**
+![](https://i.imgur.com/T5v9j9F.png)
+
+* Cliquez ensuite à gauche sur **Règles sortantes** et ajoutez une règles sortante comme suit:
+![](https://i.imgur.com/k526aeO.png)
+
+* Nous reviendrons aux règles entrante plus tard! Pour le moment nous allons devoir créer une route pour l'IPv6.
+
+* Dans le fil d’Ariane dans le haut cliquez sur votre réseau que nous avons créé au début. Une façon rapide de se déplacer dans le site.
+![](https://i.imgur.com/ygYFpLj.png)
+
+* Une fois de retour dans votre réseau virtuel, cliquez à gauche sur **Tables de routage** et cliquez sur la seule entrée dans le tableau soit **Default Route Table for ...**
+![](https://i.imgur.com/TDGF1gm.png)
+
+* Cliquez sur **Ajouter des règles de routage** et entrez les informations comme sur l'image:
+![](https://i.imgur.com/x4WEDn8.png)
+
+## Assignation des adresses IPv4 et IPv6 à notre instance, enfin!
+
+* Cliquez sur le menu burger et choisissez Instances
