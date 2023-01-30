@@ -96,3 +96,9 @@ Vous remarquerez aussi que cette section du site n'est pas encore traduite...
 ![](https://i.imgur.com/6uBs1D6.png)
 ![](https://i.imgur.com/1CbgFWp.png)
 
+* Le résultat devrait être comme suit:
+![](https://i.imgur.com/8FUGW4G.png)
+
+* Si vous avez opté pour utiliser l'IPv6 cliquez maintenant sur **Adresses IPv6** à gauche et ensuite cliquez sur ![](https://i.imgur.com/6Bvk03H.png) et assignez une adresse IPv6 dans le block qu'on a affecté à notre subnet plus tôt. J'ai choisi d'utiliser ":1" mais vous pouvez utiliser ce que vous voulez comme par exemple "fa5t:f00d:feed:1"
+![](https://i.imgur.com/e8kAdwt.png)
+
