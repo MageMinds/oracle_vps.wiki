@@ -94,6 +94,5 @@ Vous remarquerez aussi que cette section du site n'est pas encore traduite...
 
 * Dans le menu de gauche choisissez **Adresses IPv4** et cliquez sur ![](https://i.imgur.com/iPlymzg.png) au bout de l'adresse privée qui vous a été assignée pour votre instance et cliquez sur modifier.
 ![](https://i.imgur.com/6uBs1D6.png)
-
 ![](https://i.imgur.com/1CbgFWp.png)
 
