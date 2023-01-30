@@ -17,3 +17,7 @@ Une fois dans Oracle Cloud :
 * Une fois sur la page des Instances vous aurez l’impression qu’on ne peut rien faire, vous devez choisir un compartiment, c’est-à-dire le nom du réseau que vous avez choisi lors de la création de votre compte.
 ![](https://i.imgur.com/yCbj1ac.png)
 * Lorsque vous aurez choisi votre compartiment vous pourrez cliquer sur le bouton ![](https://i.imgur.com/UWaQIdX.png)
+* Donnez un nom à votre instance, je vais utiliser le nom "oracle-vps-tuto"
+* Dans la section **Image et forme** vous devez cliquer sur "Modifier" car nous devons changer des paramètres.
+![](https://i.imgur.com/XyiaqUY.png)
+![](https://i.imgur.com/Ce8yKeT.png)
