@@ -1,15 +1,4 @@
-# Introduction
-Ce document vous aidera à construire un VPS avec Oracle et leur offre gratuite. La particularité de ce VPS c’est qu’il vous offre des processeurs ARM au lieu des traditionnels x86.
-
-L’offre gratuite pour la vie d’Oracle inclus 4 cœurs ARM Ampere et 24 Go de mémoire vive. Il vous offre aussi 10 To de téléversement. Dans les terme d’engagement vous n’êtes pas supposé faire des choses illégales avec votre connexion, donc faire du torrent n’est pas conseillé. N’oubliez jamais que votre identité réelle est attachée à ce VPS.
-
-Vous devez vous créer un compte en vous rendant à l’adresse https://cloud.oracle.com/. Vous devez utiliser un navigateur vanille, C’est-à-dire un navigateur sans bloqueur de publicité ou tout autre plugin. J’utilise Edge pour se faire, car je n’y ai installé aucun outil de retrait de publicité ou fait de configuration quelconque pour bloquer des pop-ups. Bref Edge sans tambour ni trompette tel qu’il est configuré quand on l’ouvre pour la première fois.
-
-On vous demandera tout plein d’information, vous devez entrer des informations valide car leur système de détection de compte multiples et invalide est assez facile à frustrer!
-
-Ensuite viendra le temps de choisir votre région, je suis du Québec, j’ai donc choisi Montréal.
-
-## Création de votre instance
+# Création de votre instance
 Dès que votre compte est approuvé et créé vous aurez l’opportunité de créer votre première instance. 
 Une fois dans Oracle Cloud :
 * Cliquez sur le menu burger en haut à gauche et choisissez Instances
@@ -39,7 +28,7 @@ Une fois dans Oracle Cloud :
 
 * Finalement cliquez sur ![](https://i.imgur.com/xDad2Vh.png)
 
-## Création d'une adresse IPv4 réservée
+# Création d'une adresse IPv4 réservée
 Nous allons se créer une adresse IPv4 réservée qui ne changera pas automatiquement à chaque fois que l'on change notre VPS. Bref l'adresse IP sera réservée dans notre compte et pourras être assignée à n'importe quel VPS que nous allors se créer dans le futur.
 
 * Cliquez sur le menu burger et choisissez **Fonctions de réseau** et ensuite choisissez **Adresses IP publiques réservées**
@@ -48,7 +37,7 @@ Nous allons se créer une adresse IPv4 réservée qui ne changera pas automatiqu
 * Cliquez sur ![Réserver une adresse IP publique](https://i.imgur.com/cjOPTmE.png) et remplissez les champs comme suit:
 ![](https://i.imgur.com/Ghzgmv4.png)
 
-## Création d'adresses IPv6
+# Création d'adresses IPv6
 Cette portion est optionnelle, mais conseillée si vous voulez que votre VPS fasse partie de la solution! 
 Nous allons maintenant créer un block d'adresses IPv6 pour votre VPS ce qui lui donnera accès à l'Internet IPv6!
 Vous remarquerez aussi que cette section du site n'est pas encore traduite...
@@ -85,8 +74,7 @@ Vous remarquerez aussi que cette section du site n'est pas encore traduite...
 * Cliquez sur **Ajouter des règles de routage** et entrez les informations comme sur l'image:
 ![](https://i.imgur.com/x4WEDn8.png)
 
-## Assignation des adresses IPv4 et IPv6 à notre instance, enfin!
-
+# Assignation des adresses IPv4 et IPv6 à notre instance, enfin!
 * Cliquez sur le menu burger et choisissez Instances, ensuite choisissez l'instance que nous avons créée au départ qui devrait être prête maintenant!
 
 * Défilez la page vers le bas pour voir le menu d'option apparaitre à gauche, choisissez **VNIC attachées** et cliquez sur le nom de votre instance.
@@ -102,7 +90,7 @@ Vous remarquerez aussi que cette section du site n'est pas encore traduite...
 * Si vous avez opté pour utiliser l'IPv6 cliquez maintenant sur **Adresses IPv6** à gauche et ensuite cliquez sur ![](https://i.imgur.com/6Bvk03H.png) et assignez une adresse IPv6 dans le block qu'on a affecté à notre subnet plus tôt. J'ai choisi d'utiliser ":100" mais vous pouvez utiliser ce que vous voulez comme par exemple "fa5t:f00d:feed:b00b"
 ![](https://i.imgur.com/wCoLsTi.png)
 
-## Configuration terminée on prends une bière!
+# Configuration terminée on prends une bière!
 Notre instance est maintenant configurée, elle a une adresse IPv4 réservée d'assignée et une adresse IPv6 qu'on a partiellement choisi nous même. On se récompense avec une bonne bière et le prochain tutoriel nous montrera comment s'y connecter et installer Docker + Portainer et Nginx Proxy Manager. Nous allons aussi installer Wireguard pour créer un serveur VPN. 
 
 Nous verrons aussi plus tard comment créer des règles routage iptables pour accepter des connexions à votre VPS et router tout ça à travers le tunnel wireguard à votre serveur à la maison. 
