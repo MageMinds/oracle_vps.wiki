@@ -14,8 +14,10 @@ Dès que votre compte est approuvé et créé vous aurez l’opportunité de cr�
 Une fois dans Oracle Cloud :
 * Cliquez sur le menu burger en haut à gauche et choisissez Instances
 ![](https://i.imgur.com/PJMD0yJ.png)
+
 * Une fois sur la page des Instances vous aurez l’impression qu’on ne peut rien faire, vous devez choisir un compartiment, c’est-à-dire le nom du réseau que vous avez choisi lors de la création de votre compte.
 ![](https://i.imgur.com/yCbj1ac.png)
+
 * Lorsque vous aurez choisi votre compartiment vous pourrez cliquer sur le bouton ![](https://i.imgur.com/UWaQIdX.png)
 
 * Donnez un nom à votre instance, je vais utiliser le nom "oracle-vps-tuto"
@@ -36,3 +38,12 @@ Une fois dans Oracle Cloud :
 ![](https://i.imgur.com/T60JQmy.png)
 
 * Finalement cliquez sur ![](https://i.imgur.com/xDad2Vh.png)
+
+## Création d'une adresse IPv4 réservée
+Nous allons se créer une adresse IPv4 réservée qui ne changera pas automatiquement à chaque fois que l'on change notre VPS. Bref l'adresse IP sera réservée dans notre compte et pourras être assignée à n'importe quel VPS que nous allors se créer dans le futur.
+
+* Cliquez sur le menu burger et choisissez **Fonctions de réseau** et ensuite choisissez **Adresses IP publiques réservées**
+![](https://i.imgur.com/Zu3xfJO.png)
+
+* Cliquez sur ![Réserver une adresse IP publique](https://i.imgur.com/cjOPTmE.png) et remplissez les champs comme suit:
+![](https://i.imgur.com/Ghzgmv4.png)
