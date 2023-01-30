@@ -87,4 +87,13 @@ Vous remarquerez aussi que cette section du site n'est pas encore traduite...
 
 ## Assignation des adresses IPv4 et IPv6 à notre instance, enfin!
 
-* Cliquez sur le menu burger et choisissez Instances
+* Cliquez sur le menu burger et choisissez Instances, ensuite choisissez l'instance que nous avons créée au départ qui devrait être prête maintenant!
+
+* Défilez la page vers le bas pour voir le menu d'option apparaitre à gauche, choisissez **VNIC attachées** et cliquez sur le nom de votre instance.
+![](https://i.imgur.com/No5SvMO.png)
+
+* Dans le menu de gauche choisissez **Adresses IPv4** et cliquez sur ![](https://i.imgur.com/iPlymzg.png) au bout de l'adresse privée qui vous a été assignée pour votre instance et cliquez sur modifier.
+![](https://i.imgur.com/6uBs1D6.png)
+
+![](https://i.imgur.com/1CbgFWp.png)
+
