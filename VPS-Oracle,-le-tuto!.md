@@ -17,10 +17,22 @@ Une fois dans Oracle Cloud :
 * Une fois sur la page des Instances vous aurez l’impression qu’on ne peut rien faire, vous devez choisir un compartiment, c’est-à-dire le nom du réseau que vous avez choisi lors de la création de votre compte.
 ![](https://i.imgur.com/yCbj1ac.png)
 * Lorsque vous aurez choisi votre compartiment vous pourrez cliquer sur le bouton ![](https://i.imgur.com/UWaQIdX.png)
+
 * Donnez un nom à votre instance, je vais utiliser le nom "oracle-vps-tuto"
+
 * Dans la section **Image et forme** vous devez cliquer sur "Modifier" car nous devons changer des paramètres. Faites correspondre aux images ci dessous.
 ![](https://i.imgur.com/XyiaqUY.png)
 ![](https://i.imgur.com/Ce8yKeT.png)
+
+* Dans la section **Fonctions de réseau** choisissez "Créer un réseau cloud virtuel et remplissez les information comme bon vous chantent. Petite particularité contre productive, choisissez de **Ne pas affecter d'adresse IPv4 publique**. Nous allons aller en réserver une au lieu de se faire affecter une adresse éphémère.
+![](https://i.imgur.com/KEx2nTQ.png)
+
 * Dans la section Ajouter des clés SSH, vous devez sois renseigner votre clé publique si vous en avez déjà une ou vous demandez au site de vous en générer une. Pour le tuto je vais assumer que vous n'en avez pas et je vais en générer à partir du site. Il est impossible de se connecter SSH à votre VPS dans avoir une paire de clé ECDSA/RSA.
+
 * Cliquez donc sur "Enregistrer la clé privée" et ensuite sur "Enregistrer la clé publique"
 ![](https://i.imgur.com/RBlELcU.png)
+
+* Nous devons aussi ajuster la taille du volume de d'initialisation, Oracle nous donne droit à 200 Go gratuitement.
+![](https://i.imgur.com/T60JQmy.png)
+
+* Finalement cliquez sur ![](https://i.imgur.com/xDad2Vh.png)
