@@ -99,6 +99,10 @@ Vous remarquerez aussi que cette section du site n'est pas encore traduite...
 * Le résultat devrait être comme suit:
 ![](https://i.imgur.com/8FUGW4G.png)
 
-* Si vous avez opté pour utiliser l'IPv6 cliquez maintenant sur **Adresses IPv6** à gauche et ensuite cliquez sur ![](https://i.imgur.com/6Bvk03H.png) et assignez une adresse IPv6 dans le block qu'on a affecté à notre subnet plus tôt. J'ai choisi d'utiliser ":1" mais vous pouvez utiliser ce que vous voulez comme par exemple "fa5t:f00d:feed:1"
-![](https://i.imgur.com/e8kAdwt.png)
+* Si vous avez opté pour utiliser l'IPv6 cliquez maintenant sur **Adresses IPv6** à gauche et ensuite cliquez sur ![](https://i.imgur.com/6Bvk03H.png) et assignez une adresse IPv6 dans le block qu'on a affecté à notre subnet plus tôt. J'ai choisi d'utiliser ":100" mais vous pouvez utiliser ce que vous voulez comme par exemple "fa5t:f00d:feed:b00b"
+![](https://i.imgur.com/wCoLsTi.png)
 
+## Configuration terminée on prends une bière!
+Notre instance est maintenant configurée, elle a une adresse IPv4 réservée d'assignée et une adresse IPv6 qu'on a partiellement choisi nous même. On se récompense avec une bonne bière et le prochain tutoriel nous montrera comment s'y connecter et installer Docker + Portainer et Nginx Proxy Manager. Nous allons aussi installer Wireguard pour créer un serveur VPN. 
+
+Nous verrons aussi plus tard comment créer des règles routage iptables pour accepter des connexions à votre VPS et router tout ça à travers le tunnel wireguard à votre serveur à la maison. 
