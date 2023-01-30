@@ -1,1 +1,0 @@
-# VPS Oracle, le tuto!
