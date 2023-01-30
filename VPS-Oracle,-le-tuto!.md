@@ -14,3 +14,6 @@ Dès que votre compte est approuvé et créé vous aurez l’opportunité de cr�
 Une fois dans Oracle Cloud :
 * Cliquez sur le menu burger en haut à gauche et choisissez Instances
 ![](https://i.imgur.com/PJMD0yJ.png)
+* Une fois sur la page des Instances vous aurez l’impression qu’on ne peut rien faire, vous devez choisir un compartiment, c’est-à-dire le nom du réseau que vous avez choisi lors de la création de votre compte.
+![](https://i.imgur.com/yCbj1ac.png)
+* Lorsque vous aurez choisi votre compartiment vous pourrez cliquer sur le bouton ![](https://i.imgur.com/UWaQIdX.png)
